@@ -1,0 +1,5 @@
+# Local Wi-Fi credentials (copy Watch/secrets.example.h to Watch/secrets.h)
+secrets.h
+
+# macOS
+.DS_Store

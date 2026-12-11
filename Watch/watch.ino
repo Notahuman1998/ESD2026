@@ -18,8 +18,9 @@ bool rtcIrq = false;
 int16_t start_status = 0; // 0 = STOPPED, 1 = RUNNING
  
 // --- WIFI & MQTT CONFIGURATION ---
-const char* ssid = "Something_happen";     
-const char* password = "03081998";    
+#include "secrets.h"   // WIFI_SSID, WIFI_PASSWORD: copy secrets.example.h to secrets.h and fill in
+const char* ssid = WIFI_SSID;
+const char* password = WIFI_PASSWORD;
 const char* mqtt_server = "172.20.10.4";
 const int mqtt_port = 1883; 
 
